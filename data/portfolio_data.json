@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-11-01T03:28:51.587002+00:00",
+  "last_sync": "2026-11-22T04:15:15.741057+00:00",
   "profile": {
     "name": "João Soares",
     "institution": "Universidade Federal de Minas Gerais (UFMG)",
@@ -14,9 +14,68 @@
   },
   "github": {
     "username": "ojoaosoares",
-    "public_repos": 47,
+    "public_repos": 50,
     "total_stars": 4,
     "repos": [
+      {
+        "name": "kidds-cloudlab",
+        "full_name": "ojoaosoares/kidds-cloudlab",
+        "description": "",
+        "html_url": "https://github.com/ojoaosoares/kidds-cloudlab",
+        "language": "Shell",
+        "topics": [
+          "Shell"
+        ],
+        "stars": 0,
+        "forks": 0,
+        "updated_at": "2026-11-21T21:09:47Z",
+        "is_featured": false
+      },
+      {
+        "name": "xhttp-cloudlab",
+        "full_name": "ojoaosoares/xhttp-cloudlab",
+        "description": "CloudLab profile for the xHTTP benchmark: 100G server/client pair",
+        "html_url": "https://github.com/ojoaosoares/xhttp-cloudlab",
+        "language": "Shell",
+        "topics": [
+          "Shell"
+        ],
+        "stars": 0,
+        "forks": 0,
+        "updated_at": "2026-11-08T23:00:13Z",
+        "is_featured": false
+      },
+      {
+        "name": "Paralell-BvN",
+        "full_name": "ojoaosoares/Paralell-BvN",
+        "description": "Parallel Birkhoff-von Neumann decomposition via Eulerian splitting (OpenMP, NUMA-aware)",
+        "html_url": "https://github.com/ojoaosoares/Paralell-BvN",
+        "language": "C++",
+        "topics": [
+          "C++"
+        ],
+        "stars": 0,
+        "forks": 0,
+        "updated_at": "2026-11-05T01:51:39Z",
+        "is_featured": false
+      },
+      {
+        "name": "ojoaosoares.github.io",
+        "full_name": "ojoaosoares/ojoaosoares.github.io",
+        "description": "My personal site",
+        "html_url": "https://github.com/ojoaosoares/ojoaosoares.github.io",
+        "language": "HTML",
+        "topics": [
+          "css",
+          "github-actions",
+          "html",
+          "python"
+        ],
+        "stars": 0,
+        "forks": 0,
+        "updated_at": "2026-11-01T03:28:52Z",
+        "is_featured": false
+      },
       {
         "name": "AtesN-DS",
         "full_name": "ojoaosoares/AtesN-DS",
@@ -35,23 +94,6 @@
         "forks": 0,
         "updated_at": "2026-10-28T19:42:38Z",
         "is_featured": true
-      },
-      {
-        "name": "ojoaosoares.github.io",
-        "full_name": "ojoaosoares/ojoaosoares.github.io",
-        "description": "My personal site",
-        "html_url": "https://github.com/ojoaosoares/ojoaosoares.github.io",
-        "language": "HTML",
-        "topics": [
-          "css",
-          "github-actions",
-          "html",
-          "python"
-        ],
-        "stars": 0,
-        "forks": 0,
-        "updated_at": "2026-10-25T02:27:58Z",
-        "is_featured": false
       },
       {
         "name": "DPDK_ping",
